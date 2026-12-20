@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sqlite3
 from collections import defaultdict
 
 
@@ -55,6 +56,24 @@ def records():
             yield make_record('Codex', identity, row.get('timestamp'), model, delta['input_tokens'], delta['output_tokens'], delta['cached_input_tokens'], delta['cache_write_input_tokens'])
 
 
+    hermes_db = home / '.hermes/state.db'
+    if hermes_db.exists():
+        with sqlite3.connect(hermes_db.as_uri() + '?mode=ro', uri=True) as db:
+            query = """SELECT session_id, model, billing_provider, billing_base_url,
+                              billing_mode, task, api_call_count, input_tokens,
+                              output_tokens, cache_read_tokens, cache_write_tokens, last_seen
+                       FROM session_model_usage"""
+            for session, model, provider, base, mode, task, calls, inp, out, read, write, last_seen in db.execute(query):
+                if not last_seen:
+                    continue
+                timestamp = dt.datetime.fromtimestamp(last_seen, dt.timezone.utc).isoformat()
+                identity = json.dumps([session, model, provider, base, mode, task])
+                result = make_record('Hermes Agent', identity, timestamp, model, inp, out, read, write)
+                if result:
+                    result['calls'] = max(0, calls or 0)
+                    yield result
+
+
 def read_lines(file):
     with file.open(encoding='utf-8', errors='replace') as stream:
         for line in stream:
@@ -88,7 +107,7 @@ def aggregate(items):
             continue
         seen.add(row['key'])
         group = groups[(row['day'],row['tool'],row['model'])]
-        group['calls'] += 1
+        group['calls'] += row.get('calls', 1)
         for field in ('input','output','cache_read','cache_write'):
             group[field] += row[field]
     return [dict(day=day,tool=tool,model=model,**values) for (day,tool,model),values in sorted(groups.items())]
