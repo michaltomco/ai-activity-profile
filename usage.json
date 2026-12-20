@@ -1,10 +1,740 @@
 {
-  "generated_at": "2026-12-20T12:09:20.667141+00:00",
+  "generated_at": "2026-12-20T12:18:31.817971+00:00",
   "sources": [
     "desktop",
     "contabo"
   ],
   "daily": [
+    {
+      "day": "2026-08-20",
+      "tool": "Codex",
+      "model": "gpt-5.5",
+      "calls": 1,
+      "input": 15261,
+      "output": 11,
+      "cache_read": 5504,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-21",
+      "tool": "Codex",
+      "model": "gpt-5.5",
+      "calls": 2,
+      "input": 33055,
+      "output": 23,
+      "cache_read": 11008,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-22",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 4,
+      "input": 33299,
+      "output": 575,
+      "cache_read": 24576,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-22",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 12,
+      "input": 180829,
+      "output": 2619,
+      "cache_read": 156928,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-23",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 1,
+      "input": 14824,
+      "output": 391,
+      "cache_read": 9984,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-25",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 1,
+      "input": 8926,
+      "output": 186,
+      "cache_read": 4864,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-25",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 6,
+      "input": 114546,
+      "output": 1228,
+      "cache_read": 74752,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-29",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 2,
+      "input": 15472,
+      "output": 285,
+      "cache_read": 10752,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-08-29",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 4,
+      "input": 69859,
+      "output": 1428,
+      "cache_read": 57344,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-23",
+      "tool": "Codex",
+      "model": "gpt-6-astra",
+      "calls": 1,
+      "input": 14851,
+      "output": 7,
+      "cache_read": 12032,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-23",
+      "tool": "Codex",
+      "model": "gpt-6-luna",
+      "calls": 171,
+      "input": 10331806,
+      "output": 113373,
+      "cache_read": 9869568,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-24",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 12,
+      "input": 373892,
+      "output": 3161,
+      "cache_read": 335872,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-24",
+      "tool": "Codex",
+      "model": "gpt-6-luna",
+      "calls": 27,
+      "input": 3033466,
+      "output": 26428,
+      "cache_read": 2896128,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-26",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 113,
+      "input": 2807155,
+      "output": 14141,
+      "cache_read": 2322176,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-26",
+      "tool": "Codex",
+      "model": "gpt-5.5",
+      "calls": 3,
+      "input": 51861,
+      "output": 27,
+      "cache_read": 16512,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-26",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 824,
+      "input": 99238388,
+      "output": 231514,
+      "cache_read": 96598784,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-27",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 1,
+      "input": 15092,
+      "output": 120,
+      "cache_read": 4864,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-09-27",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 4,
+      "input": 789217,
+      "output": 643,
+      "cache_read": 599040,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-01",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 19,
+      "input": 678865,
+      "output": 2406,
+      "cache_read": 583936,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-01",
+      "tool": "Codex",
+      "model": "gpt-5.5",
+      "calls": 4,
+      "input": 74404,
+      "output": 62,
+      "cache_read": 15872,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-01",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 175,
+      "input": 16410940,
+      "output": 38814,
+      "cache_read": 15850752,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-02",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 1,
+      "input": 18962,
+      "output": 12,
+      "cache_read": 12160,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-06",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 75,
+      "input": 3199625,
+      "output": 7234,
+      "cache_read": 2832640,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-06",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 18,
+      "input": 406845,
+      "output": 3459,
+      "cache_read": 337664,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-06",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 215,
+      "input": 25421578,
+      "output": 74074,
+      "cache_read": 24587520,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-07",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 63,
+      "input": 7975479,
+      "output": 5047,
+      "cache_read": 7735552,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-07",
+      "tool": "Codex",
+      "model": "gpt-5.5",
+      "calls": 1,
+      "input": 22174,
+      "output": 10,
+      "cache_read": 1408,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-07",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 87,
+      "input": 14716216,
+      "output": 35815,
+      "cache_read": 14459776,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-08",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 4,
+      "input": 51002,
+      "output": 541,
+      "cache_read": 25600,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-08",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 13,
+      "input": 395501,
+      "output": 2181,
+      "cache_read": 317184,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-10",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 4,
+      "input": 108778,
+      "output": 776,
+      "cache_read": 88448,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-15",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 209,
+      "input": 19539304,
+      "output": 19369,
+      "cache_read": 18657024,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-15",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 465,
+      "input": 67850352,
+      "output": 130197,
+      "cache_read": 66319744,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-16",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 162,
+      "input": 10308094,
+      "output": 16577,
+      "cache_read": 9905408,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-16",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 240,
+      "input": 48185666,
+      "output": 86137,
+      "cache_read": 47362560,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-17",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 2,
+      "input": 28207,
+      "output": 412,
+      "cache_read": 12032,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-17",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 9,
+      "input": 441391,
+      "output": 1679,
+      "cache_read": 384896,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-19",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 192,
+      "input": 18965281,
+      "output": 17713,
+      "cache_read": 18363008,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-19",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 299,
+      "input": 96352908,
+      "output": 236361,
+      "cache_read": 94935552,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-20",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 140,
+      "input": 8576880,
+      "output": 13668,
+      "cache_read": 7881472,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-20",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 415,
+      "input": 45429435,
+      "output": 174231,
+      "cache_read": 44245632,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-21",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 162,
+      "input": 17700920,
+      "output": 13122,
+      "cache_read": 17100800,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-21",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 185,
+      "input": 35705095,
+      "output": 96545,
+      "cache_read": 35404416,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-22",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 94,
+      "input": 8107814,
+      "output": 7267,
+      "cache_read": 7710464,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-22",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 148,
+      "input": 14273295,
+      "output": 51094,
+      "cache_read": 13710080,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-23",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 5,
+      "input": 123030,
+      "output": 587,
+      "cache_read": 78976,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-23",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 10,
+      "input": 866664,
+      "output": 3179,
+      "cache_read": 772864,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-25",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 46,
+      "input": 2543661,
+      "output": 4232,
+      "cache_read": 2428416,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-25",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 73,
+      "input": 14750619,
+      "output": 27498,
+      "cache_read": 14407168,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-26",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 2,
+      "input": 480592,
+      "output": 193,
+      "cache_read": 252416,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-28",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 27,
+      "input": 855108,
+      "output": 2738,
+      "cache_read": 772480,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-10-28",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 73,
+      "input": 5367610,
+      "output": 22601,
+      "cache_read": 5114368,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-01",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 3,
+      "input": 38321,
+      "output": 410,
+      "cache_read": 29184,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-01",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 6,
+      "input": 186443,
+      "output": 1592,
+      "cache_read": 156544,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-02",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 87,
+      "input": 3973213,
+      "output": 9092,
+      "cache_read": 3634816,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-02",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 256,
+      "input": 16952883,
+      "output": 47300,
+      "cache_read": 16481280,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-03",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 9,
+      "input": 244532,
+      "output": 932,
+      "cache_read": 223360,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-04",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 469,
+      "input": 57086960,
+      "output": 47060,
+      "cache_read": 55436288,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-04",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 708,
+      "input": 270948558,
+      "output": 668973,
+      "cache_read": 269214080,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-05",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 529,
+      "input": 54266574,
+      "output": 57843,
+      "cache_read": 50919424,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-05",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 1068,
+      "input": 241139167,
+      "output": 571613,
+      "cache_read": 238123136,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-06",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 381,
+      "input": 40884996,
+      "output": 34939,
+      "cache_read": 39527168,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-06",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 811,
+      "input": 164057607,
+      "output": 449647,
+      "cache_read": 162697984,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-07",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 168,
+      "input": 15372488,
+      "output": 16183,
+      "cache_read": 14615552,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-07",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 407,
+      "input": 94399129,
+      "output": 328916,
+      "cache_read": 92447872,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-08",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 7,
+      "input": 118246,
+      "output": 827,
+      "cache_read": 73216,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-08",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 49,
+      "input": 2221846,
+      "output": 6034,
+      "cache_read": 1848448,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-09",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 320,
+      "input": 21027456,
+      "output": 28180,
+      "cache_read": 19683968,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-09",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 790,
+      "input": 134127425,
+      "output": 347090,
+      "cache_read": 132286464,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-10",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 459,
+      "input": 46308265,
+      "output": 48253,
+      "cache_read": 43314944,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-10",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 946,
+      "input": 166333560,
+      "output": 586737,
+      "cache_read": 164822784,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-11",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 128,
+      "input": 11143293,
+      "output": 11965,
+      "cache_read": 10556928,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-11",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 215,
+      "input": 50431133,
+      "output": 172699,
+      "cache_read": 49148544,
+      "cache_write": 0
+    },
     {
       "day": "2026-11-11",
       "tool": "Command Code",
@@ -36,6 +766,146 @@
       "cache_write": 0
     },
     {
+      "day": "2026-11-17",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 142,
+      "input": 8362401,
+      "output": 14220,
+      "cache_read": 7837696,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-17",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 303,
+      "input": 243108390,
+      "output": 877854,
+      "cache_read": 240017024,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-18",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 297,
+      "input": 29827787,
+      "output": 28692,
+      "cache_read": 27341824,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-18",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 449,
+      "input": 102458872,
+      "output": 300086,
+      "cache_read": 100385152,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-18",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 393,
+      "input": 75836741,
+      "output": 100077,
+      "cache_read": 74898176,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-19",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 281,
+      "input": 25836624,
+      "output": 30265,
+      "cache_read": 24424960,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-19",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 44,
+      "input": 1865215,
+      "output": 4329,
+      "cache_read": 1810688,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-19",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 1117,
+      "input": 221443251,
+      "output": 320822,
+      "cache_read": 218416000,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-20",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 382,
+      "input": 48605538,
+      "output": 43864,
+      "cache_read": 46207872,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-20",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 102,
+      "input": 23899763,
+      "output": 47082,
+      "cache_read": 23653120,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-20",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 1114,
+      "input": 229259374,
+      "output": 270759,
+      "cache_read": 226787072,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-21",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 130,
+      "input": 19865922,
+      "output": 16202,
+      "cache_read": 18296448,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-21",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 279,
+      "input": 65605327,
+      "output": 235248,
+      "cache_read": 64954368,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-21",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 94,
+      "input": 9774836,
+      "output": 13860,
+      "cache_read": 9644800,
+      "cache_write": 0
+    },
+    {
       "day": "2026-11-21",
       "tool": "Command Code",
       "model": "deepseek/deepseek-v4.1-flash",
@@ -53,6 +923,26 @@
       "input": 2220668,
       "output": 21192,
       "cache_read": 2003456,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-24",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 15,
+      "input": 467918,
+      "output": 1753,
+      "cache_read": 413824,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-24",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 41,
+      "input": 2979728,
+      "output": 11359,
+      "cache_read": 2888064,
       "cache_write": 0
     },
     {
@@ -77,12 +967,72 @@
     },
     {
       "day": "2026-11-26",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 42,
+      "input": 1873535,
+      "output": 4104,
+      "cache_read": 1710080,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-26",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 108,
+      "input": 21960752,
+      "output": 84436,
+      "cache_read": 21497472,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-26",
       "tool": "Command Code",
       "model": "deepseek/deepseek-v4.1-flash",
       "calls": 1,
       "input": 404492,
       "output": 1016,
       "cache_read": 5888,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-27",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 103,
+      "input": 12794459,
+      "output": 9159,
+      "cache_read": 11549696,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-27",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 72,
+      "input": 13126913,
+      "output": 40604,
+      "cache_read": 13045760,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-27",
+      "tool": "Codex",
+      "model": "gpt-6.2-astra",
+      "calls": 31,
+      "input": 7031094,
+      "output": 4763,
+      "cache_read": 6805888,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-27",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 305,
+      "input": 91719616,
+      "output": 45230,
+      "cache_read": 90671232,
       "cache_write": 0
     },
     {
@@ -97,12 +1047,52 @@
     },
     {
       "day": "2026-11-28",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 83,
+      "input": 9472046,
+      "output": 7594,
+      "cache_read": 7855872,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-28",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 418,
+      "input": 106037172,
+      "output": 96359,
+      "cache_read": 105159424,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-28",
       "tool": "Command Code",
       "model": "deepseek/deepseek-v4.1-flash",
       "calls": 112,
       "input": 23536636,
       "output": 85296,
       "cache_read": 22489088,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-29",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 8,
+      "input": 1537600,
+      "output": 653,
+      "cache_read": 1151360,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-29",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 35,
+      "input": 8009523,
+      "output": 6946,
+      "cache_read": 7776896,
       "cache_write": 0
     },
     {
@@ -127,12 +1117,72 @@
     },
     {
       "day": "2026-12-01",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 24,
+      "input": 1106318,
+      "output": 2934,
+      "cache_read": 811520,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-01",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 76,
+      "input": 7288799,
+      "output": 26483,
+      "cache_read": 6867328,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-01",
       "tool": "Command Code",
       "model": "deepseek/deepseek-v4.1-flash",
       "calls": 103,
       "input": 39523084,
       "output": 49169,
       "cache_read": 30034944,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-02",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 13,
+      "input": 524441,
+      "output": 1498,
+      "cache_read": 408192,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-02",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 74,
+      "input": 7975877,
+      "output": 15449,
+      "cache_read": 7671552,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-04",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 1,
+      "input": 10276,
+      "output": 275,
+      "cache_read": 5888,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-04",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 9,
+      "input": 393267,
+      "output": 2904,
+      "cache_read": 344448,
       "cache_write": 0
     },
     {
@@ -146,6 +1196,196 @@
       "cache_write": 0
     },
     {
+      "day": "2026-12-05",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 9,
+      "input": 292919,
+      "output": 979,
+      "cache_read": 255488,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-05",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 30,
+      "input": 2656859,
+      "output": 10270,
+      "cache_read": 2553344,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-07",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 28,
+      "input": 929958,
+      "output": 3256,
+      "cache_read": 770688,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-07",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 90,
+      "input": 5855918,
+      "output": 23034,
+      "cache_read": 5476096,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-08",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 106,
+      "input": 9482323,
+      "output": 10625,
+      "cache_read": 8555520,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-08",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 234,
+      "input": 39553020,
+      "output": 96599,
+      "cache_read": 39075968,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-09",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 28,
+      "input": 2378125,
+      "output": 2897,
+      "cache_read": 2178688,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-09",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 197,
+      "input": 69817906,
+      "output": 50260,
+      "cache_read": 68992640,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-10",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 5,
+      "input": 302028,
+      "output": 628,
+      "cache_read": 235392,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-10",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 15,
+      "input": 6513171,
+      "output": 3743,
+      "cache_read": 6082944,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-11",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 50,
+      "input": 5052649,
+      "output": 5441,
+      "cache_read": 4730624,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-11",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 420,
+      "input": 62813127,
+      "output": 93205,
+      "cache_read": 61584640,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-12",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 8,
+      "input": 442835,
+      "output": 779,
+      "cache_read": 377472,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-12",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 36,
+      "input": 11339031,
+      "output": 6901,
+      "cache_read": 11024384,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-13",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 86,
+      "input": 6347088,
+      "output": 8454,
+      "cache_read": 5501824,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-13",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 430,
+      "input": 110540825,
+      "output": 79248,
+      "cache_read": 109309568,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-15",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 22,
+      "input": 2938411,
+      "output": 2075,
+      "cache_read": 2693457,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-15",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 18,
+      "input": 2519378,
+      "output": 2475,
+      "cache_read": 2257504,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-15",
+      "tool": "Codex",
+      "model": "gpt-6.3-astra",
+      "calls": 102,
+      "input": 18354438,
+      "output": 16691,
+      "cache_read": 18075809,
+      "cache_write": 0
+    },
+    {
       "day": "2026-12-15",
       "tool": "Command Code",
       "model": "deepseek/deepseek-v4.1-flash",
@@ -153,6 +1393,76 @@
       "input": 137225536,
       "output": 547088,
       "cache_read": 135245440,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 70,
+      "input": 4727039,
+      "output": 8184,
+      "cache_read": 4436861,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "gpt-5.6-luna",
+      "calls": 1,
+      "input": 15935,
+      "output": 5,
+      "cache_read": 8448,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "gpt-6-luna",
+      "calls": 1,
+      "input": 16467,
+      "output": 5,
+      "cache_read": 9600,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "gpt-6.1-sol",
+      "calls": 1,
+      "input": 17158,
+      "output": 5,
+      "cache_read": 10240,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "gpt-6.1-terra",
+      "calls": 3,
+      "input": 51164,
+      "output": 249,
+      "cache_read": 30720,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 342,
+      "input": 19115305,
+      "output": 71646,
+      "cache_read": 18423469,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Codex",
+      "model": "gpt-6.3-astra",
+      "calls": 3,
+      "input": 50822,
+      "output": 249,
+      "cache_read": 28416,
       "cache_write": 0
     },
     {
@@ -183,6 +1493,26 @@
       "input": 102129017,
       "output": 1408636,
       "cache_read": 96786304,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-17",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 3,
+      "input": 67643,
+      "output": 386,
+      "cache_read": 34771,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-17",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 14,
+      "input": 712490,
+      "output": 1284,
+      "cache_read": 646634,
       "cache_write": 0
     },
     {
@@ -306,6 +1636,36 @@
       "cache_write": 0
     },
     {
+      "day": "2026-12-18",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 59,
+      "input": 2446767,
+      "output": 8272,
+      "cache_read": 2098673,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 351,
+      "input": 27538365,
+      "output": 81807,
+      "cache_read": 26918135,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Codex",
+      "model": "gpt-6.3-astra",
+      "calls": 124,
+      "input": 11367803,
+      "output": 19994,
+      "cache_read": 11115903,
+      "cache_write": 0
+    },
+    {
       "day": "2026-12-19",
       "tool": "Antigravity",
       "model": "claude-opus-5-5-medium",
@@ -346,6 +1706,26 @@
       "cache_write": 0
     },
     {
+      "day": "2026-12-19",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 100,
+      "input": 28872918,
+      "output": 26799,
+      "cache_read": 27434220,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-19",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 662,
+      "input": 78825614,
+      "output": 167437,
+      "cache_read": 77574298,
+      "cache_write": 0
+    },
+    {
       "day": "2026-12-20",
       "tool": "Antigravity",
       "model": "gemini-4-hydrogen-tiered-high",
@@ -359,20 +1739,20 @@
       "day": "2026-12-20",
       "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 629,
-      "input": 6431577,
-      "output": 647965,
-      "cache_read": 108658519,
+      "calls": 644,
+      "input": 7041636,
+      "output": 667509,
+      "cache_read": 112573713,
       "cache_write": 0
     },
     {
       "day": "2026-12-20",
       "tool": "Antigravity",
       "model": "gemini-helium-high",
-      "calls": 665,
-      "input": 16406561,
-      "output": 624398,
-      "cache_read": 136342072,
+      "calls": 692,
+      "input": 17785224,
+      "output": 649522,
+      "cache_read": 143765776,
       "cache_write": 0
     },
     {
@@ -383,6 +1763,26 @@
       "input": 303222,
       "output": 27346,
       "cache_read": 3293077,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-20",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 26,
+      "input": 1144803,
+      "output": 2924,
+      "cache_read": 1003390,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-20",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 220,
+      "input": 14374283,
+      "output": 37118,
+      "cache_read": 14189461,
       "cache_write": 0
     }
   ]

@@ -27,6 +27,34 @@ def records():
             yield make_record('Command Code', str(row['id']), row.get('timestamp'), row.get('model'), usage.get('inputTokens'), usage.get('outputTokens'), usage.get('cacheReadTokens'), usage.get('cacheWriteTokens'))
 
 
+    for file in (home / '.codex/sessions').rglob('*.jsonl'):
+        previous = dict.fromkeys(('input_tokens', 'output_tokens', 'cached_input_tokens', 'cache_write_input_tokens'), 0)
+        model = 'Unknown'
+        for row in read_lines(file):
+            payload = row.get('payload', {})
+            if not isinstance(payload, dict):
+                continue
+            if row.get('type') == 'turn_context':
+                model = payload.get('model') or model
+            if payload.get('type') != 'token_count' or not isinstance(payload.get('info'), dict):
+                continue
+            total = payload['info'].get('total_token_usage')
+            if not isinstance(total, dict):
+                continue
+            current = {key: total.get(key, 0) for key in previous}
+            if any(not isinstance(value, int) or value < 0 for value in current.values()):
+                continue
+            # Repeated cumulative checkpoints are not additional responses.
+            delta = {key: max(0, current[key] - previous[key]) for key in previous}
+            if current['input_tokens'] < previous['input_tokens'] or current['output_tokens'] < previous['output_tokens']:
+                delta = current.copy()
+            previous = current
+            if not any(delta.values()):
+                continue
+            identity = json.dumps([row.get('timestamp'), current, delta], sort_keys=True)
+            yield make_record('Codex', identity, row.get('timestamp'), model, delta['input_tokens'], delta['output_tokens'], delta['cached_input_tokens'], delta['cache_write_input_tokens'])
+
+
 def read_lines(file):
     with file.open(encoding='utf-8', errors='replace') as stream:
         for line in stream:
