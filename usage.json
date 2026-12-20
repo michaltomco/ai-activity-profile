@@ -1,0 +1,389 @@
+{
+  "generated_at": "2026-12-20T12:09:20.667141+00:00",
+  "sources": [
+    "desktop",
+    "contabo"
+  ],
+  "daily": [
+    {
+      "day": "2026-11-11",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 731,
+      "input": 220043142,
+      "output": 529527,
+      "cache_read": 216625792,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-12",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 493,
+      "input": 131550458,
+      "output": 440152,
+      "cache_read": 127808474,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-13",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 299,
+      "input": 66415254,
+      "output": 214057,
+      "cache_read": 61894400,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-21",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 17,
+      "input": 459286,
+      "output": 11068,
+      "cache_read": 430848,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-22",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 27,
+      "input": 2220668,
+      "output": 21192,
+      "cache_read": 2003456,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-24",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 149,
+      "input": 48374160,
+      "output": 118694,
+      "cache_read": 47219072,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-25",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 38,
+      "input": 14950745,
+      "output": 31864,
+      "cache_read": 14155776,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-26",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 1,
+      "input": 404492,
+      "output": 1016,
+      "cache_read": 5888,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-27",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 169,
+      "input": 20324279,
+      "output": 258972,
+      "cache_read": 19970816,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-28",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 112,
+      "input": 23536636,
+      "output": 85296,
+      "cache_read": 22489088,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-29",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 131,
+      "input": 37428038,
+      "output": 88775,
+      "cache_read": 35389696,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-11-30",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 37,
+      "input": 12623412,
+      "output": 19552,
+      "cache_read": 10982912,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-01",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 103,
+      "input": 39523084,
+      "output": 49169,
+      "cache_read": 30034944,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-04",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 9,
+      "input": 3603964,
+      "output": 1958,
+      "cache_read": 3206144,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-15",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 369,
+      "input": 137225536,
+      "output": 547088,
+      "cache_read": 135245440,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 1377,
+      "input": 325603137,
+      "output": 1625611,
+      "cache_read": 317240704,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Command Code",
+      "model": "moonshotai/Kimi-K3",
+      "calls": 7,
+      "input": 176767,
+      "output": 4890,
+      "cache_read": 147200,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-16",
+      "tool": "Command Code",
+      "model": "subquadratic/subq-savant-1.4:free",
+      "calls": 810,
+      "input": 102129017,
+      "output": 1408636,
+      "cache_read": 96786304,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-17",
+      "tool": "Command Code",
+      "model": "subquadratic/subq-savant-1.4:free",
+      "calls": 271,
+      "input": 28281452,
+      "output": 587102,
+      "cache_read": 26065024,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "claude-opus-5-5-medium",
+      "calls": 22,
+      "input": 213325,
+      "output": 12211,
+      "cache_read": 1412656,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "claude-sonnet-5-5-medium",
+      "calls": 21,
+      "input": 344092,
+      "output": 15160,
+      "cache_read": 1567741,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-carbon-medium",
+      "calls": 34,
+      "input": 468971,
+      "output": 83656,
+      "cache_read": 4591378,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-high",
+      "calls": 200,
+      "input": 3165872,
+      "output": 173623,
+      "cache_read": 56659356,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-low",
+      "calls": 7,
+      "input": 101619,
+      "output": 1130,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-medium",
+      "calls": 20,
+      "input": 266607,
+      "output": 49936,
+      "cache_read": 1336635,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-tiered-high",
+      "calls": 334,
+      "input": 2219903,
+      "output": 609003,
+      "cache_read": 42302125,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-high",
+      "calls": 223,
+      "input": 2194574,
+      "output": 200061,
+      "cache_read": 34039226,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-low",
+      "calls": 4,
+      "input": 56020,
+      "output": 926,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-medium",
+      "calls": 659,
+      "input": 3194040,
+      "output": 692474,
+      "cache_read": 49642265,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-18",
+      "tool": "Antigravity",
+      "model": "gemini-helium-high",
+      "calls": 44,
+      "input": 1426469,
+      "output": 33625,
+      "cache_read": 5136227,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-19",
+      "tool": "Antigravity",
+      "model": "claude-opus-5-5-medium",
+      "calls": 21,
+      "input": 441622,
+      "output": 7214,
+      "cache_read": 2058241,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-19",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-tiered-high",
+      "calls": 325,
+      "input": 2577572,
+      "output": 434565,
+      "cache_read": 37882266,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-19",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-high",
+      "calls": 467,
+      "input": 6120935,
+      "output": 562746,
+      "cache_read": 81751518,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-19",
+      "tool": "Antigravity",
+      "model": "gemini-helium-high",
+      "calls": 928,
+      "input": 17503694,
+      "output": 837925,
+      "cache_read": 184134581,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-20",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-tiered-high",
+      "calls": 96,
+      "input": 1613477,
+      "output": 671356,
+      "cache_read": 5286582,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-20",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-high",
+      "calls": 629,
+      "input": 6431577,
+      "output": 647965,
+      "cache_read": 108658519,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-20",
+      "tool": "Antigravity",
+      "model": "gemini-helium-high",
+      "calls": 665,
+      "input": 16406561,
+      "output": 624398,
+      "cache_read": 136342072,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-20",
+      "tool": "Antigravity",
+      "model": "gemini-helium-tiered-xhigh",
+      "calls": 18,
+      "input": 303222,
+      "output": 27346,
+      "cache_read": 3293077,
+      "cache_write": 0
+    }
+  ]
+}
