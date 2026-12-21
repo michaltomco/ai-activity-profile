@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:22:04.582269+00:00",
+  "generated_at": "2026-12-21T11:05:59.992402+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2309,30 +2309,30 @@
       "day": "2026-12-20",
       "tool": "Antigravity",
       "model": "gemini-4-hydrogen-tiered-high",
-      "calls": 96,
-      "input": 1613477,
-      "output": 671356,
-      "cache_read": 5286582,
+      "calls": 556,
+      "input": 6126561,
+      "output": 2091478,
+      "cache_read": 30185374,
       "cache_write": 0
     },
     {
       "day": "2026-12-20",
       "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 647,
-      "input": 7053788,
-      "output": 672925,
-      "cache_read": 113597706,
+      "calls": 1502,
+      "input": 17194443,
+      "output": 1656821,
+      "cache_read": 268393953,
       "cache_write": 0
     },
     {
       "day": "2026-12-20",
       "tool": "Antigravity",
       "model": "gemini-helium-high",
-      "calls": 706,
-      "input": 18838233,
-      "output": 664268,
-      "cache_read": 147483369,
+      "calls": 2024,
+      "input": 52220584,
+      "output": 1948939,
+      "cache_read": 410360727,
       "cache_write": 0
     },
     {
@@ -2349,20 +2349,60 @@
       "day": "2026-12-20",
       "tool": "Codex",
       "model": "codex-auto-review",
-      "calls": 26,
-      "input": 1144803,
-      "output": 2924,
-      "cache_read": 1003390,
+      "calls": 59,
+      "input": 2153685,
+      "output": 6064,
+      "cache_read": 1844474,
       "cache_write": 0
     },
     {
       "day": "2026-12-20",
       "tool": "Codex",
       "model": "gpt-6.2-sol",
-      "calls": 239,
-      "input": 16634745,
-      "output": 41196,
-      "cache_read": 16440080,
+      "calls": 1072,
+      "input": 133060364,
+      "output": 198480,
+      "cache_read": 131815670,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-21",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-high",
+      "calls": 94,
+      "input": 1953479,
+      "output": 155934,
+      "cache_read": 15201627,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-21",
+      "tool": "Antigravity",
+      "model": "gemini-helium-high",
+      "calls": 179,
+      "input": 4058589,
+      "output": 172371,
+      "cache_read": 33378355,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-21",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 5,
+      "input": 96885,
+      "output": 849,
+      "cache_read": 60930,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-21",
+      "tool": "Codex",
+      "model": "gpt-6.2-sol",
+      "calls": 75,
+      "input": 10766205,
+      "output": 15514,
+      "cache_read": 10268539,
       "cache_write": 0
     }
   ]
