@@ -10,7 +10,7 @@ Run `python collect.py --remote contabo > usage.json` to refresh locally using H
 
 ## Automatic refresh
 
-The desktop user systemd timer collects desktop and Contabo activity daily at noon Prague time, catches up after offline periods, and retries failed refreshes after 15 minutes. It publishes only the aggregate JSON to the main branch. Install the supplied units from this checkout:
+The desktop user systemd timer collects desktop and Contabo activity twice daily at midnight and noon Prague time, catches up after offline periods, and retries failed refreshes after 15 minutes. It publishes only the aggregate JSON to the main branch. Install the supplied units from this checkout:
 
 ```sh
 mkdir -p ~/.config/systemd/user
