@@ -1,0 +1,11 @@
+[Unit]
+Description=Collect and publish AI activity from desktop and Contabo
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projects/ai-activity-profile
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin
+ExecStart=%h/Projects/ai-activity-profile/refresh.sh
+TimeoutStartSec=15min
+Restart=on-failure
+RestartSec=15min
