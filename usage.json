@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:05:59.992402+00:00",
+  "generated_at": "2026-12-22T07:42:28.293508+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2368,41 +2368,71 @@
     {
       "day": "2026-12-21",
       "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-low",
+      "calls": 4,
+      "input": 67329,
+      "output": 642,
+      "cache_read": 0,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-21",
+      "tool": "Antigravity",
+      "model": "gemini-4-hydrogen-tiered-high",
+      "calls": 289,
+      "input": 2592224,
+      "output": 546104,
+      "cache_read": 36736515,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-21",
+      "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 94,
-      "input": 1953479,
-      "output": 155934,
-      "cache_read": 15201627,
+      "calls": 471,
+      "input": 6094777,
+      "output": 650763,
+      "cache_read": 75954475,
       "cache_write": 0
     },
     {
       "day": "2026-12-21",
       "tool": "Antigravity",
       "model": "gemini-helium-high",
-      "calls": 179,
-      "input": 4058589,
-      "output": 172371,
-      "cache_read": 33378355,
+      "calls": 1196,
+      "input": 18038683,
+      "output": 1192052,
+      "cache_read": 217577322,
       "cache_write": 0
     },
     {
       "day": "2026-12-21",
       "tool": "Codex",
       "model": "codex-auto-review",
-      "calls": 5,
-      "input": 96885,
-      "output": 849,
-      "cache_read": 60930,
+      "calls": 20,
+      "input": 647129,
+      "output": 2010,
+      "cache_read": 559632,
       "cache_write": 0
     },
     {
       "day": "2026-12-21",
       "tool": "Codex",
       "model": "gpt-6.2-sol",
-      "calls": 75,
-      "input": 10766205,
-      "output": 15514,
-      "cache_read": 10268539,
+      "calls": 208,
+      "input": 18708321,
+      "output": 35324,
+      "cache_read": 17974579,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-22",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-high",
+      "calls": 9,
+      "input": 62025,
+      "output": 10436,
+      "cache_read": 347935,
       "cache_write": 0
     }
   ]
