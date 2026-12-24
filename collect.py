@@ -123,7 +123,7 @@ def main():
         print(json.dumps([row for row in items if row]))
         return
     if args.remote:
-        result = subprocess.run(['hc','exec','--on',args.remote,'-i','python3','-','--records'],input=Path(__file__).read_text(),capture_output=True,text=True,check=True)
+        result = subprocess.run(['hc','exec','--on',args.remote,'--timeout','300','-i','python3','-','--records'],input=Path(__file__).read_text(),capture_output=True,text=True,check=True)
         items.extend(json.loads(result.stdout))
     data = {'generated_at':dt.datetime.now(dt.timezone.utc).isoformat(),'sources':['desktop'] + ([args.remote] if args.remote else []),'daily':aggregate(items)}
     print(json.dumps(data,indent=2))

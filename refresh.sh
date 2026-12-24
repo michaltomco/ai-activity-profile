@@ -3,9 +3,20 @@ set -euo pipefail
 cd "$(dirname "$0")"
 export GIT_TERMINAL_PROMPT=0
 
+# DNS may still be coming up after boot or resume.
+retry_git() {
+    local delay
+    for delay in 10 30; do
+        git "$@" && return 0
+        echo "git $1 failed, retrying in ${delay}s" >&2
+        sleep "$delay"
+    done
+    git "$@"
+}
+
 # Only publish from the dashboard's main branch.
 test "$(git branch --show-current)" = main
-git pull --ff-only origin main
+retry_git pull --ff-only origin main
 git diff --quiet HEAD -- usage.json
 git diff --cached --quiet
 
@@ -24,4 +35,4 @@ PY
 cp "$snapshot" usage.json
 git add -- usage.json
 git commit -m "Refresh daily AI activity" -- usage.json
-git push origin main
+retry_git push origin main
