@@ -1,9 +1,8 @@
 [Unit]
-Description=Twice-daily AI activity dashboard refresh
+Description=Refresh AI activity dashboard four times daily
 
 [Timer]
-OnCalendar=*-*-* 00:00:00 Europe/Prague
-OnCalendar=*-*-* 12:00:00 Europe/Prague
+OnCalendar=*-*-* 00,06,12,18:00:00 Europe/Prague
 Persistent=true
 
 [Install]
