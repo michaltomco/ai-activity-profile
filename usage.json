@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:52:40.915681+00:00",
+  "generated_at": "2026-12-26T11:00:30.537976+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2583,6 +2583,66 @@
       "input": 33854469,
       "output": 59683,
       "cache_read": 33598447,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Antigravity",
+      "model": "gemini-4-carbon-high",
+      "calls": 7,
+      "input": 45266,
+      "output": 18741,
+      "cache_read": 261381,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-high",
+      "calls": 182,
+      "input": 2384547,
+      "output": 216125,
+      "cache_read": 26065490,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Antigravity",
+      "model": "gemini-4-neon-medium",
+      "calls": 72,
+      "input": 398446,
+      "output": 89177,
+      "cache_read": 3342611,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Antigravity",
+      "model": "gemini-helium-high",
+      "calls": 919,
+      "input": 6873778,
+      "output": 1001936,
+      "cache_read": 101221208,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 5,
+      "input": 235308,
+      "output": 526,
+      "cache_read": 183158,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Codex",
+      "model": "gpt-6.3-astra",
+      "calls": 175,
+      "input": 14847967,
+      "output": 32451,
+      "cache_read": 14697765,
       "cache_write": 0
     }
   ]
