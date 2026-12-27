@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:00:32.966145+00:00",
+  "generated_at": "2026-12-27T10:24:59.314556+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2588,21 +2588,31 @@
     {
       "day": "2026-12-26",
       "tool": "Antigravity",
+      "model": "claude-opus-5-5-high",
+      "calls": 193,
+      "input": 1989484,
+      "output": 97121,
+      "cache_read": 9878415,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-26",
+      "tool": "Antigravity",
       "model": "gemini-4-carbon-high",
-      "calls": 11,
-      "input": 364973,
-      "output": 29299,
-      "cache_read": 572682,
+      "calls": 308,
+      "input": 5677149,
+      "output": 562864,
+      "cache_read": 55210404,
       "cache_write": 0
     },
     {
       "day": "2026-12-26",
       "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 311,
-      "input": 4732467,
-      "output": 408225,
-      "cache_read": 54707133,
+      "calls": 354,
+      "input": 5666836,
+      "output": 473803,
+      "cache_read": 67910336,
       "cache_write": 0
     },
     {
@@ -2619,30 +2629,30 @@
       "day": "2026-12-26",
       "tool": "Antigravity",
       "model": "gemini-helium-high",
-      "calls": 2381,
-      "input": 15571792,
-      "output": 2385470,
-      "cache_read": 325319399,
+      "calls": 4497,
+      "input": 28105914,
+      "output": 4288037,
+      "cache_read": 644662001,
       "cache_write": 0
     },
     {
       "day": "2026-12-26",
       "tool": "Codex",
       "model": "codex-auto-review",
-      "calls": 14,
-      "input": 509688,
-      "output": 1356,
-      "cache_read": 418479,
+      "calls": 50,
+      "input": 2589497,
+      "output": 5211,
+      "cache_read": 2408454,
       "cache_write": 0
     },
     {
       "day": "2026-12-26",
       "tool": "Codex",
       "model": "gpt-6.3-astra",
-      "calls": 200,
-      "input": 15818595,
-      "output": 36952,
-      "cache_read": 15629490,
+      "calls": 458,
+      "input": 34612130,
+      "output": 86877,
+      "cache_read": 33993851,
       "cache_write": 0
     }
   ]
