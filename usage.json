@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:00:31.582792+00:00",
+  "generated_at": "2026-12-28T09:13:58.442068+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2669,10 +2669,10 @@
       "day": "2026-12-27",
       "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 1178,
-      "input": 12409275,
-      "output": 1857476,
-      "cache_read": 112856734,
+      "calls": 1651,
+      "input": 17281428,
+      "output": 2495265,
+      "cache_read": 167606038,
       "cache_write": 0
     },
     {
@@ -2689,10 +2689,10 @@
       "day": "2026-12-27",
       "tool": "Antigravity",
       "model": "gemini-helium-medium",
-      "calls": 1639,
-      "input": 15546768,
-      "output": 1684874,
-      "cache_read": 147895201,
+      "calls": 2886,
+      "input": 26347052,
+      "output": 2705669,
+      "cache_read": 237364622,
       "cache_write": 0
     },
     {
@@ -2713,6 +2713,16 @@
       "input": 43909718,
       "output": 106388,
       "cache_read": 43128115,
+      "cache_write": 0
+    },
+    {
+      "day": "2026-12-28",
+      "tool": "Antigravity",
+      "model": "gemini-helium-medium",
+      "calls": 2,
+      "input": 5141,
+      "output": 1997,
+      "cache_read": 300719,
       "cache_write": 0
     }
   ]
