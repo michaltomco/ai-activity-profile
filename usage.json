@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:00:40.005994+00:00",
+  "generated_at": "2026-12-31T11:05:44.097964+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2799,20 +2799,20 @@
       "day": "2026-12-30",
       "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 1000,
-      "input": 10202053,
-      "output": 1417845,
-      "cache_read": 91239503,
+      "calls": 1001,
+      "input": 10267897,
+      "output": 1419548,
+      "cache_read": 91441878,
       "cache_write": 0
     },
     {
       "day": "2026-12-30",
       "tool": "Antigravity",
       "model": "gemini-helium-medium",
-      "calls": 3238,
-      "input": 24255375,
-      "output": 2694418,
-      "cache_read": 310531929,
+      "calls": 3269,
+      "input": 24346922,
+      "output": 2713581,
+      "cache_read": 318400162,
       "cache_write": 0
     }
   ]
