@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:00:35.018168+00:00",
+  "generated_at": "2027-01-01T15:00:39.236687+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2858,21 +2858,51 @@
     {
       "day": "2027-01-01",
       "tool": "Antigravity",
+      "model": "claude-opus-5-5-medium",
+      "calls": 91,
+      "input": 818470,
+      "output": 84825,
+      "cache_read": 6796071,
+      "cache_write": 0
+    },
+    {
+      "day": "2027-01-01",
+      "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 193,
-      "input": 2880639,
-      "output": 265342,
-      "cache_read": 23383394,
+      "calls": 774,
+      "input": 8024558,
+      "output": 964824,
+      "cache_read": 111849328,
       "cache_write": 0
     },
     {
       "day": "2027-01-01",
       "tool": "Antigravity",
       "model": "gemini-helium-medium",
-      "calls": 723,
-      "input": 5689003,
-      "output": 417519,
-      "cache_read": 64467878,
+      "calls": 2416,
+      "input": 18239870,
+      "output": 1730295,
+      "cache_read": 240679022,
+      "cache_write": 0
+    },
+    {
+      "day": "2027-01-01",
+      "tool": "Codex",
+      "model": "codex-auto-review",
+      "calls": 22,
+      "input": 552483,
+      "output": 1949,
+      "cache_read": 502651,
+      "cache_write": 0
+    },
+    {
+      "day": "2027-01-01",
+      "tool": "Codex",
+      "model": "gpt-6.3-astra",
+      "calls": 62,
+      "input": 2710377,
+      "output": 21411,
+      "cache_read": 2620874,
       "cache_write": 0
     }
   ]
