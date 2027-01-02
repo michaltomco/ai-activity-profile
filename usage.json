@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:00:36.541964+00:00",
+  "generated_at": "2027-01-02T15:00:50.176973+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2909,30 +2909,40 @@
       "day": "2027-01-02",
       "tool": "Antigravity",
       "model": "gemini-4-neon-high",
-      "calls": 515,
-      "input": 4270556,
-      "output": 760551,
-      "cache_read": 48934704,
+      "calls": 1202,
+      "input": 12980245,
+      "output": 1719556,
+      "cache_read": 128919915,
       "cache_write": 0
     },
     {
       "day": "2027-01-02",
       "tool": "Antigravity",
       "model": "gemini-helium-medium",
-      "calls": 3075,
-      "input": 18059834,
-      "output": 2519953,
-      "cache_read": 224637984,
+      "calls": 5939,
+      "input": 38714719,
+      "output": 5031596,
+      "cache_read": 525719556,
       "cache_write": 0
     },
     {
       "day": "2027-01-02",
       "tool": "Codex",
       "model": "gpt-6.3-astra",
-      "calls": 356,
-      "input": 23663351,
-      "output": 47071,
-      "cache_read": 22833388,
+      "calls": 369,
+      "input": 25097583,
+      "output": 50005,
+      "cache_read": 23954561,
+      "cache_write": 0
+    },
+    {
+      "day": "2027-01-02",
+      "tool": "Command Code",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "calls": 14,
+      "input": 481537,
+      "output": 8419,
+      "cache_read": 442368,
       "cache_write": 0
     }
   ]
