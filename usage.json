@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:00:42.938701+00:00",
+  "generated_at": "2027-01-02T08:15:18.420490+00:00",
   "sources": [
     "desktop",
     "contabo"
@@ -2899,10 +2899,10 @@
       "day": "2027-01-01",
       "tool": "Codex",
       "model": "gpt-6.3-astra",
-      "calls": 759,
-      "input": 47626376,
-      "output": 142606,
-      "cache_read": 46190740,
+      "calls": 1009,
+      "input": 69640455,
+      "output": 177154,
+      "cache_read": 67214042,
       "cache_write": 0
     }
   ]
